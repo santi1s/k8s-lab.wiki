@@ -93,7 +93,7 @@ sudo docker login
 sudo docker tag debian:custom1 <DOCKER_USER>/debian:custom1
 
 # push the image to your image repo
-sudo docker push sturrent/debian:custom1
+sudo docker push <DOCKER_USER>/debian:custom1
 
 # check your images and tags at https://hub.docker.com/
 
